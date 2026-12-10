@@ -2,6 +2,10 @@
 
 MATLAB implementation of the PEM-CIPNLMS adaptive filtering algorithm.
 
+This project is the open-source code for the paper: https://doi.org/10.11684/j.issn.1000-310X.2026.01.028
+
+Sentong Wang, Zhi Quan, Zhengzhou University.
+
 ## Requirements
 
 - MATLAB R2019b or later
