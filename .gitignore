@@ -1,0 +1,9 @@
+# 仿真输出（可由 scripts/run_paper_scenarios.m 重新生成）
+results/*.mat
+results/audio/*.wav
+results/*.png
+
+# MATLAB 临时文件
+*.asv
+*.autosave
+slprj/
