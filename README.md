@@ -155,4 +155,4 @@ A single case (122000 samples, order 512) takes roughly 5–10 seconds on MATLAB
 
 ## License
 
-MIT
+This project is released under the MIT License. See [LICENSE](LICENSE) for the full text.
