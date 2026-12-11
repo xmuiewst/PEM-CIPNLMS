@@ -156,3 +156,7 @@ A single case (122000 samples, order 512) takes roughly 5–10 seconds on MATLAB
 ## License
 
 This project is released under the MIT License. See [LICENSE](LICENSE) for the full text.
+
+The MIT License covers the source code only. The audio files in `data/audio/` are
+third-party material and are **not** covered by this license; each remains subject to
+its own terms. See [data/audio/NOTICE.md](data/audio/NOTICE.md) for details.
